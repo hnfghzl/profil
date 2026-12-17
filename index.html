@@ -539,7 +539,10 @@
       body { padding: 0; background: #fffefa; }
       .page-shell { min-height: 100svh; grid-template-columns: 1fr; box-shadow: none; }
       .portrait-panel { min-height: 360px; padding: 24px; }
-      .portrait-panel::before { background-position: center 25%; }
+      .portrait-panel::before {
+        background-image: url("assets/thumbnail.jpeg");
+        background-position: center center;
+      }
       .portrait-bottom h1 { font-size: 58px; }
       .links-panel { padding: 27px 24px 24px; }
       .links-top { margin-bottom: 43px; }
